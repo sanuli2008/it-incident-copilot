@@ -1,0 +1,31 @@
+{
+  "best_model": "Logistic Regression (baseline)",
+  "features": [
+    "environment",
+    "service",
+    "alert_type",
+    "severity",
+    "priority",
+    "metric_value",
+    "business_hours",
+    "prior_alerts_24h",
+    "open_tickets_queue",
+    "sla_minutes",
+    "hour",
+    "weekday"
+  ],
+  "results": [
+    {
+      "model": "Logistic Regression (baseline)",
+      "roc_auc": 0.909,
+      "pr_auc": 0.717,
+      "f1": 0.626
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.887,
+      "pr_auc": 0.656,
+      "f1": 0.597
+    }
+  ]
+}
